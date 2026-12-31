@@ -55,16 +55,25 @@ Final-year Computer Science student interested in **AI & Software Engineering**,
 
 `Data Structures & Algorithms` · `Object-Oriented Programming` · `System Design`
 
+
 ## ◆ GitHub Telemetry
 
 <div align="center">
-  <img width="100%" src="./profile-3d-contrib/profile-night-green.svg" alt="3D GitHub contribution graph" />
-  <br/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=KAUSHALK123&show_icons=true&hide_border=true&bg_color=0d1117&title_color=49e5a4&icon_color=49e5a4&text_color=c9d1d9" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KAUSHALK123&layout=compact&hide_border=true&bg_color=0d1117&title_color=49e5a4&text_color=c9d1d9" alt="Repository language distribution" />
-  <br/>
-  <img width="75%" src="https://streak-stats.demolab.com?user=KAUSHALK123&hide_border=true&background=0d1117&ring=49e5a4&fire=49e5a4&currStreakLabel=49e5a4&dates=8b949e&sideLabels=c9d1d9&sideNums=c9d1d9&currStreakNum=c9d1d9" alt="Contribution streak" />
+
+  <a href="https://KAUSHALK123.github.io/KAUSHALK123/telemetry/">
+    <img src="https://img.shields.io/badge/OPEN_LIVE_TELEMETRY-00C985?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+
+  <a href="https://github.com/KAUSHALK123">
+    <img src="https://img.shields.io/badge/EXPLORE_GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+
+  <br/><br/>
+
+  <img width="100%" src="./profile-3d-contrib/profile-night-green.svg" alt="GitHub contribution graph" />
+
 </div>
+
 
 ---
 
