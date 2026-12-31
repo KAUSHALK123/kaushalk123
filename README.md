@@ -1,5 +1,4 @@
-```html
-<div align="center">
+ <div align="center">
   <img src="./assets/intro.gif" width="100%" alt="KAUSHALK123 — Engineering Intelligence" />
   <br/><br/>
   <a href="https://www.linkedin.com/in/kaushal-k-610946290/"><img src="https://img.shields.io/badge/LinkedIn-Connect-123c2c?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -24,35 +23,33 @@ Final-year Computer Science student interested in **AI & Software Engineering**,
 | **[AetherPhoenix](https://github.com/KAUSHALK123/AetherPhoenix)** | Multi-agent browser automation exploring planning, execution, supervision and recovery. |
 | **Twiggy Genie** | AI-powered commerce assistant using Model Context Protocol (MCP) tools. |
 
-<!-- Add the verified Twiggy Genie repository URL when available. -->
-
 ## ◆ Engineering Stack
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,c,cpp&theme=dark" alt="JavaScript, TypeScript, Python, Java, C, C++" />
+<img src="https://skillicons.dev/icons?i=js,ts,py,java,c,cpp&theme=dark" alt="Programming languages" />
 
 `SQL`
 
 **Frontend & Mobile**
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark" alt="HTML5, CSS3, React, Next.js, Tailwind CSS, Bootstrap" />
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark" alt="Frontend technologies" />
 
 `React Native`
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,sqlite&theme=dark" alt="Node.js, Express, MongoDB, MySQL, SQLite" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,sqlite&theme=dark" alt="Backend technologies" />
 
 **Hardware & Creative Engineering**
 
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,blender,unity&theme=dark" alt="Arduino, Raspberry Pi, Blender, Unity" />
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,blender,unity&theme=dark" alt="Hardware and creative tools" />
 
 `ESP32` · `IoT` · `Robotics`
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,gcp,postman,docker,androidstudio&theme=dark" alt="Git, GitHub, VS Code, Google Cloud, Postman, Docker, Android Studio" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,gcp,postman,docker,androidstudio&theme=dark" alt="Development tools" />
 
 **Computer Science Fundamentals**
 
@@ -74,4 +71,3 @@ Final-year Computer Science student interested in **AI & Software Engineering**,
 <div align="center">
   <sub>KAUSHALK123 / ENGINEERING INTELLIGENCE</sub>
 </div>
-```
