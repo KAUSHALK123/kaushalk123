@@ -1,18 +1,179 @@
 
-## ◆ GitHub Telemetry
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub Telemetry | KAUSHALK123</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 35px 18px;
+  background: #0d1117; color: #c9d1d9;
+  font-family: Arial, sans-serif;
+}
+main { max-width: 1000px; margin: auto; }
+header { display:flex; justify-content:space-between;
+  align-items:center; flex-wrap:wrap; gap:15px; }
+h1 { color:#49e5a4; letter-spacing:2px; }
+small,.muted { color:#8b949e; }
+select,button {
+  background:#161b22; color:#49e5a4;
+  border:1px solid #23865c; border-radius:7px;
+  padding:10px 14px; cursor:pointer;
+}
+.panel {
+  background:#111820; border:1px solid #26343b;
+  border-radius:12px; padding:22px; margin-top:22px;
+}
+.stats { display:flex; gap:25px; flex-wrap:wrap; }
+.stat strong { display:block; font-size:27px; color:#49e5a4; }
+#tree {
+  display:grid; grid-template-columns:repeat(53, minmax(7px,1fr));
+  grid-template-rows:repeat(7,12px);
+  grid-auto-flow:column; gap:4px;
+  overflow-x:auto; padding:12px 0;
+}
+.day { background:#202830; border-radius:2px; min-width:7px; }
+.day[data-level="1"] {background:#0e4429}
+.day[data-level="2"] {background:#006d32}
+.day[data-level="3"] {background:#26a641}
+.day[data-level="4"] {background:#49e5a4}
+#activity li { margin:12px 0; }
+a { color:#49e5a4; text-decoration:none; }
+footer { text-align:center; margin-top:35px; color:#8b949e; }
+@media(max-width:600px) {
+  #tree { grid-template-columns:repeat(53,10px); }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <small>KAUSHALK123 / ENGINEERING INTELLIGENCE</small>
+    <h1>GITHUB TELEMETRY</h1>
+  </div>
+  <select id="year" aria-label="Select contribution year"></select>
+</header>
 
-<div align="center">
+<section class="panel">
+  <small>CONTRIBUTION ARCHIVE</small>
+  <h2 id="heading">2027 ACTIVITY</h2>
+  <div class="stats">
+    <div class="stat">
+      <strong id="total">—</strong>
+      <small>CONTRIBUTIONS</small>
+    </div>
+    <div class="stat">
+      <strong id="active">—</strong>
+      <small>ACTIVE DAYS</small>
+    </div>
+  </div>
+  <p class="muted" id="status">Loading contribution data...</p>
+  <div id="tree"></div>
+  <small>Less activity ▪ ▪ ▪ ▪ More activity</small>
+</section>
 
-  <a href="https://KAUSHALK123.github.io/KAUSHALK123/telemetry/">
-    <img src="https://img.shields.io/badge/OPEN_LIVE_TELEMETRY-00C985?style=for-the-badge&logo=github&logoColor=white" />
+<section class="panel">
+  <h2>Latest Public Activity</h2>
+  <ul id="activity"><li>Loading activity...</li></ul>
+  <a href="https://github.com/KAUSHALK123?tab=activity">
+    VIEW ALL GITHUB ACTIVITY ↗
   </a>
+</section>
 
-  <a href="https://github.com/KAUSHALK123">
-    <img src="https://img.shields.io/badge/EXPLORE_GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+<footer>
+  KAUSHALK123 · ENGINEERING INTELLIGENCE · <span id="footerYear"></span>
+</footer>
+</main>
 
-  <br/><br/>
+<script>
+const username = "KAUSHALK123";
+const yearSelect = document.getElementById("year");
 
-  <img width="100%" src="./profile-3d-contrib/profile-night-green.svg" alt="GitHub contribution graph" />
+const currentYear = new Date().getFullYear();
+for (let y = currentYear; y >= 2025; y--) {
+  const option = document.createElement("option");
+  option.value = y;
+  option.textContent = y;
+  yearSelect.appendChild(option);
+}
 
-</div>
+async function loadYear(year) {
+  document.getElementById("heading").textContent = year + " ACTIVITY";
+  document.getElementById("footerYear").textContent = year;
+  document.getElementById("status").textContent = "Fetching contributions...";
+  document.getElementById("tree").replaceChildren();
+
+  try {
+    const response = await fetch(
+      `https://github-contributions-api.jogruber.de/v4/${username}?y=${year}`
+    );
+    if (!response.ok) throw new Error("Contribution service unavailable");
+
+    const data = await response.json();
+    const contributions = data.contributions || [];
+    const total = contributions.reduce((sum, day) => sum + day.count, 0);
+    const active = contributions.filter(day => day.count > 0).length;
+
+    document.getElementById("total").textContent = total.toLocaleString();
+    document.getElementById("active").textContent = active;
+    document.getElementById("status").textContent =
+      `Contribution history for ${year}`;
+
+    contributions.forEach(day => {
+      const cell = document.createElement("div");
+      cell.className = "day";
+      cell.dataset.level = day.level || 0;
+      cell.title = `${day.date}: ${day.count} contributions`;
+      document.getElementById("tree").appendChild(cell);
+    });
+  } catch (error) {
+    document.getElementById("status").textContent =
+      "Unable to fetch contribution history. Please try again later.";
+    document.getElementById("total").textContent = "—";
+    document.getElementById("active").textContent = "—";
+  }
+}
+
+yearSelect.addEventListener("change", () => loadYear(yearSelect.value));
+
+async function loadActivity() {
+  const list = document.getElementById("activity");
+  try {
+    const response = await fetch(
+      `https://api.github.com/users/${username}/events/public?per_page=10`
+    );
+    if (!response.ok) throw new Error("Activity unavailable");
+
+    const events = await response.json();
+    list.replaceChildren();
+
+    if (!events.length) {
+      list.textContent = "No recent public activity available.";
+      return;
+    }
+
+    events.forEach(event => {
+      const li = document.createElement("li");
+      const link = document.createElement("a");
+      link.href = `https://github.com/${event.repo.name}`;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent =
+        `${event.type.replace("Event", "")} · ${event.repo.name}`;
+      li.appendChild(link);
+      list.appendChild(li);
+    });
+  } catch {
+    list.textContent = "Public activity feed temporarily unavailable.";
+  }
+}
+
+yearSelect.value = currentYear;
+loadYear(currentYear);
+loadActivity();
+</script>
+</body>
+</html>
