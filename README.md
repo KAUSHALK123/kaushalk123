@@ -1,3 +1,4 @@
+```html
 <div align="center">
   <img src="./assets/intro.gif" width="100%" alt="KAUSHALK123 — Engineering Intelligence" />
   <br/><br/>
@@ -7,7 +8,7 @@
 
 ---
 
-## 01 / Developer Profile
+## ◆ Developer Profile
 
 Final-year Computer Science student interested in **AI & Software Engineering**, building applications that connect software, intelligent agents and physical hardware.
 
@@ -15,7 +16,7 @@ Final-year Computer Science student interested in **AI & Software Engineering**,
 - Interested in system design, full-stack development, robotics and intelligent systems.
 - Building practical projects across data analytics, browser automation and AI-powered commerce.
 
-## 02 / Selected Projects
+## ◆ Selected Projects
 
 | Project | Overview |
 | :--- | :--- |
@@ -25,39 +26,39 @@ Final-year Computer Science student interested in **AI & Software Engineering**,
 
 <!-- Add the verified Twiggy Genie repository URL when available. -->
 
-## 03 / Engineering Stack
+## ◆ Engineering Stack
 
-**Programming languages**
+**Programming Languages**
 
 <img src="https://skillicons.dev/icons?i=js,ts,py,java,c,cpp&theme=dark" alt="JavaScript, TypeScript, Python, Java, C, C++" />
 
 `SQL`
 
-**Frontend & mobile**
+**Frontend & Mobile**
 
 <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap&theme=dark" alt="HTML5, CSS3, React, Next.js, Tailwind CSS, Bootstrap" />
 
 `React Native`
 
-**Backend & databases**
+**Backend & Databases**
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,sqlite&theme=dark" alt="Node.js, Express, MongoDB, MySQL, SQLite" />
 
-**Hardware & creative engineering**
+**Hardware & Creative Engineering**
 
 <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,blender,unity&theme=dark" alt="Arduino, Raspberry Pi, Blender, Unity" />
 
 `ESP32` · `IoT` · `Robotics`
 
-**Tools & platforms**
+**Tools & Platforms**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,gcp,postman,docker,androidstudio&theme=dark" alt="Git, GitHub, VS Code, Google Cloud, Postman, Docker, Android Studio" />
 
-**Computer science fundamentals**
+**Computer Science Fundamentals**
 
 `Data Structures & Algorithms` · `Object-Oriented Programming` · `System Design`
 
-## 04 / GitHub Telemetry
+## ◆ GitHub Telemetry
 
 <div align="center">
   <img width="100%" src="./profile-3d-contrib/profile-night-green.svg" alt="3D GitHub contribution graph" />
@@ -70,4 +71,7 @@ Final-year Computer Science student interested in **AI & Software Engineering**,
 
 ---
 
-<div align="center"><sub>KAUSHALK123 / ENGINEERING INTELLIGENCE</sub></div>
+<div align="center">
+  <sub>KAUSHALK123 / ENGINEERING INTELLIGENCE</sub>
+</div>
+```
